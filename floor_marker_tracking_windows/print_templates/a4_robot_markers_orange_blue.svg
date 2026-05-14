@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <title>A4 Robot Markers - Orange Front and Royal Blue Rear</title>
+  <rect x="0" y="0" width="210" height="297" fill="#ffffff"/>
+
+  <style>
+    .cut-line { fill: none; stroke: #111111; stroke-width: 0.45; stroke-dasharray: 3 2; }
+    .panel-border { fill: #ffffff; stroke: #111111; stroke-width: 1.8; }
+    .marker-outline { fill: none; stroke: #111111; stroke-width: 3.5; }
+    .label { font-family: Arial, Helvetica, sans-serif; font-size: 8px; font-weight: 700; fill: #111111; text-anchor: middle; }
+    .small { font-family: Arial, Helvetica, sans-serif; font-size: 4px; fill: #333333; text-anchor: middle; }
+  </style>
+
+  <!-- DEPAN / FRONT marker: solid orange -->
+  <g id="depan_orange_marker">
+    <rect x="20" y="30" width="80" height="80" class="panel-border"/>
+    <circle cx="60" cy="70" r="27" fill="#ff2a00"/>
+    <circle cx="60" cy="70" r="27" class="marker-outline"/>
+    <rect x="20" y="30" width="80" height="80" class="cut-line"/>
+    <text x="60" y="122" class="label">DEPAN - ORANGE #FF2A00</text>
+    <text x="60" y="129" class="small">Print 100%, matte paper/sticker, do not scale</text>
+  </g>
+
+  <!-- BELAKANG / REAR marker: royal blue -->
+  <g id="belakang_blue_marker">
+    <rect x="110" y="30" width="80" height="80" class="panel-border"/>
+    <circle cx="150" cy="70" r="27" fill="#0057ff"/>
+    <circle cx="150" cy="70" r="27" class="marker-outline"/>
+    <rect x="110" y="30" width="80" height="80" class="cut-line"/>
+    <text x="150" y="122" class="label">BELAKANG - ROYAL BLUE #0057FF</text>
+    <text x="150" y="129" class="small">Print 100%, matte paper/sticker, do not scale</text>
+  </g>
+
+  <!-- Spare larger circles if user wants to cut circles only -->
+  <g id="spare_large_circles">
+    <circle cx="60" cy="190" r="34" fill="#ff2a00"/>
+    <circle cx="60" cy="190" r="34" class="marker-outline"/>
+    <text x="60" y="236" class="label">SPARE ORANGE 68 mm</text>
+
+    <circle cx="150" cy="190" r="34" fill="#0057ff"/>
+    <circle cx="150" cy="190" r="34" class="marker-outline"/>
+    <text x="150" y="236" class="label">SPARE BLUE 68 mm</text>
+  </g>
+
+  <text x="105" y="280" class="small">Recommended marker colors: orange #FF2A00, royal blue #0057FF. Use matte print and avoid glossy lamination.</text>
+</svg>

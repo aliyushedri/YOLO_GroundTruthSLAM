@@ -1,0 +1,29 @@
+H:
+- - 0.0001556315300079565
+  - -0.009671232909100906
+  - 2.866868389587964
+- - -0.009769385284863498
+  - -0.0005129959568423528
+  - 6.170835346784091
+- - -3.281556799809123e-05
+  - -0.00011248684915855973
+  - 1.0
+source:
+  labels: C:\Users\alyus\Documents\Pemrograman_Dri\AGV2_ACS\CalibrasiCameraFisheye\floor_marker_tracking_windows\labels\floor_points2.csv
+  image_dir: C:\Users\alyus\Documents\Pemrograman_Dri\AGV2_ACS\CalibrasiCameraFisheye\calibration_output\extrinsic_dataset2
+stats:
+  num_labels: 75
+  num_inliers: 75
+  mean_error_m: 0.022571407390164215
+  median_error_m: 0.02047449468806777
+  mean_inlier_error_m: 0.022571407390164215
+  max_error_m: 0.0598701899835108
+world_bounds:
+  min_x_m: 0.0
+  max_x_m: 1.6
+  min_y_m: 0.0
+  max_y_m: 5.6000000000000005
+  margin_m: 0.5
+frames:
+  image_pixel: input undistorted image pixel
+  floor_world: x forward meter, y left meter

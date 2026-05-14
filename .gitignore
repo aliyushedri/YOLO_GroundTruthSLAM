@@ -1,0 +1,56 @@
+# Python cache and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+.claude/
+
+# Temporary editor files
+tempCodeRunnerFile.py
+*.tmp
+*.log
+
+# Calibration run artifacts
+calibration_output/captured/
+calibration_output/extrinsic_dataset/
+calibration_output/extrinsic_dataset*/
+calibration_output/marker_debug_preview.png
+calibration_output/*.npz
+calibration_outputv1/captured/
+calibration_outputv1/extrinsic_dataset/
+calibration_outputv1/extrinsic_dataset*/
+calibration_outputv1/marker_debug_preview.png
+calibration_outputv1/*.npz
+
+# Tracking outputs, recordings, and datasets
+floor_marker_tracking_windows/outputs/
+floor_marker_tracking_windows/outputs2/
+floor_marker_tracking_windows/yolo_dataset/
+floor_marker_tracking_windows/Yolo_model/
+floor_marker_tracking_windows/record_data/
+floor_marker_tracking_windows/recordings/
+
+# Large/generated media and ML artifacts
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.bag
+*.db3
+*.mcap
+*.pcd
+*.pt
+*.onnx
+*.engine
+*.weights
+*.bin
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.zip
+*.rar
+*.7z

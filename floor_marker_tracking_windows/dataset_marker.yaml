@@ -1,0 +1,30 @@
+# Dataset YOLO untuk training model deteksi marker depan/belakang
+#
+# Struktur folder yang dibutuhkan:
+#   dataset/
+#   ├── images/
+#   │   ├── train/   ← gambar training
+#   │   └── val/     ← gambar validasi
+#   └── labels/
+#       ├── train/   ← label YOLO (.txt) training
+#       └── val/     ← label YOLO (.txt) validasi
+#
+# Format label YOLO (tiap baris dalam file .txt):
+#   <class_id> <cx_norm> <cy_norm> <w_norm> <h_norm>
+#   Contoh: 0 0.45 0.62 0.05 0.08
+#
+# Cara training:
+#   yolo train model=yolo26n.pt data=dataset_marker.yaml epochs=100 imgsz=640
+#
+# Hasil training tersimpan di:
+#   runs/detect/train/weights/best.pt
+
+path: ./dataset    # path ke root folder dataset (relatif terhadap lokasi file ini)
+train: images/train
+val: images/val
+
+# Class
+nc: 2              # jumlah class
+names:
+  0: depan         # marker depan robot
+  1: belakang      # marker belakang robot
