@@ -29,7 +29,6 @@ calibration_outputv1/*.npz
 floor_marker_tracking_windows/outputs/
 floor_marker_tracking_windows/outputs2/
 floor_marker_tracking_windows/yolo_dataset/
-floor_marker_tracking_windows/Yolo_model/
 floor_marker_tracking_windows/record_data/
 floor_marker_tracking_windows/recordings/
 
@@ -54,3 +53,7 @@ floor_marker_tracking_windows/recordings/
 *.zip
 *.rar
 *.7z
+
+# Keep the trained YOLO model required by this project.
+!floor_marker_tracking_windows/Yolo_model/
+!floor_marker_tracking_windows/Yolo_model/**
